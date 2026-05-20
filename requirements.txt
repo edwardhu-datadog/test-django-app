@@ -1,1 +1,6 @@
 Django
+opentelemetry-distro
+opentelemetry-sdk
+opentelemetry-exporter-otlp
+opentelemetry-instrumentation-django
+python-dotenv
